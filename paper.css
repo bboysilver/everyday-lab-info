@@ -1,0 +1,14 @@
+*{box-sizing:border-box}
+body{background:#fcf6e7;color:#123636;font:17px/1.8 "Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;margin:0}
+main{margin:auto;width:min(88%,730px);padding:6vh 0}
+header,footer{display:flex;align-items:center;justify-content:space-between;border-block:2px solid;padding:14px 0;font-size:.9em}
+header b,header a{font-size:1.15em;font-weight:900}
+h1{margin:9% 0 5%;font-size:clamp(2.3rem,7.8vw,5.1rem);line-height:1.18;letter-spacing:-.06em}
+h1 span{color:#c93e1e}
+.lead{font-size:1.38em;max-width:24em;line-height:1.55}
+h2{font-size:1.22em;margin:2em 0 .4em;letter-spacing:-.04em}
+h2:before{content:"";display:inline-block;width:.6em;height:.6em;background:#e74d26;margin-right:.5em;border-radius:50%}
+article{padding-bottom:2em}
+p{margin:.65em 0}
+a{color:#075f57;text-underline-offset:.24em}
+a:hover{color:#ae3014}
